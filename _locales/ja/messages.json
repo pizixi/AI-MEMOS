@@ -1,0 +1,191 @@
+{
+   "actionTitle": {
+      "message": "AI-MEMOSに送信"
+   },
+   "aiApiKeyRequired": {
+      "message": "API キーを入力してください"
+   },
+   "aiNoContent": {
+      "message": "まず内容を入力してください"
+   },
+   "aiNotConfigured": {
+      "message": "まず AI モデルを設定してください"
+   },
+   "aiOptimizeFailed": {
+      "message": "AI 最適化に失敗しました"
+   },
+   "aiOptimizeSuccess": {
+      "message": "AI 最適化が完了しました！"
+   },
+   "aiOptimizeTooltip": {
+      "message": "AI で最適化"
+   },
+   "aiOptimizing": {
+      "message": "AI が最適化中..."
+   },
+   "apiFailed": {
+      "message": "API呼び出しに失敗しました"
+   },
+   "apiNotFound": {
+      "message": "APIエンドポイントが見つかりません。Memosバージョンを確認してください"
+   },
+   "archiveFailed": {
+      "message": "アーカイブ失敗 😭"
+   },
+   "archiveSuccess": {
+      "message": "アーカイブ成功！😊"
+   },
+   "extDescription": {
+      "message": "AI搭載のMemosブラウザ拡張機能 - アイデアと知識を素早く記録、賢く整理、美しく管理"
+   },
+   "extName": {
+      "message": "AI-MEMOS"
+   },
+   "getTabFailed": {
+      "message": "タブの取得失敗 😭"
+   },
+   "invalidToken": {
+      "message": "無効なトークンまたはURL 😭"
+   },
+   "languageChangeConfirm": {
+      "message": "言語を変更しますか？"
+   },
+   "languageChanged": {
+      "message": "言語を変更しました"
+   },
+   "languageLabel": {
+      "message": "言語"
+   },
+   "linkTooltip": {
+      "message": "リンクを取得"
+   },
+   "llmApiKeyLabel": {
+      "message": "API キー"
+   },
+   "llmApiKeyPlaceholder": {
+      "message": "API キーを入力"
+   },
+   "llmCustomModelPlaceholder": {
+      "message": "カスタムモデル名を入力"
+   },
+   "llmModelLabel": {
+      "message": "AI モデル"
+   },
+   "llmProviderLabel": {
+      "message": "AI モデルプロバイダー"
+   },
+   "lockPrivate": {
+      "message": "自分のみ"
+   },
+   "lockProtected": {
+      "message": "メンバー"
+   },
+   "lockPublic": {
+      "message": "全員"
+   },
+   "memoFailed": {
+      "message": "失敗！😭"
+   },
+   "memoSuccess": {
+      "message": "成功！😊"
+   },
+   "memoUploading": {
+      "message": "送信中..."
+   },
+   "noMemosFound": {
+      "message": "メモが見つかりません"
+   },
+   "noSearchResults": {
+      "message": "一致するメモが見つかりません"
+   },
+   "noTagsFound": {
+      "message": "タグが見つかりません"
+   },
+   "picCancelDrag": {
+      "message": "アップロードをキャンセル"
+   },
+   "picDrag": {
+      "message": "ウィンドウにドラッグして画像をアップロード"
+   },
+   "picFailed": {
+      "message": "画像のアップロードに失敗"
+   },
+   "picPending": {
+      "message": "画像がアップロード待ち"
+   },
+   "picSuccess": {
+      "message": "アップロード完了"
+   },
+   "picUploading": {
+      "message": "画像をアップロード中..."
+   },
+   "placeApiTokens": {
+      "message": "Memos Access Tokensを入力"
+   },
+   "placeApiUrl": {
+      "message": "MemosホームページURLを入力"
+   },
+   "placeContent": {
+      "message": "今の考えは..."
+   },
+   "placeHideInput": {
+      "message": "デフォルト「自分のみ表示」タグ名"
+   },
+   "placeShowInput": {
+      "message": "デフォルト「全員に表示」タグ名"
+   },
+   "randomTooltip": {
+      "message": "ランダムレビュー"
+   },
+   "saveBtn": {
+      "message": "保存"
+   },
+   "saveSuccess": {
+      "message": "情報を保存しました"
+   },
+   "searchNone": {
+      "message": "見つかりません、別の言葉を試してください"
+   },
+   "searchNow": {
+      "message": "何を検索しますか？"
+   },
+   "searchTooltip": {
+      "message": "検索"
+   },
+   "sendImageTo": {
+      "message": "画像をMemosに送信"
+   },
+   "sendLinkTo": {
+      "message": "リンクをMemosに送信"
+   },
+   "sendTo": {
+      "message": "Memosに送信 \"%s\""
+   },
+   "settingsBtn": {
+      "message": "設定"
+   },
+   "submitBtn": {
+      "message": "記録"
+   },
+   "tagsTooltip": {
+      "message": "タグを追加"
+   },
+   "themeAuto": {
+      "message": "自動"
+   },
+   "themeDark": {
+      "message": "ダーク"
+   },
+   "themeLight": {
+      "message": "ライト"
+   },
+   "todoTooltip": {
+      "message": "TODOを追加"
+   },
+   "uploadTooltip": {
+      "message": "リソースをアップロード"
+   },
+   "visibilityTooltip": {
+      "message": "公開範囲を設定"
+   }
+}

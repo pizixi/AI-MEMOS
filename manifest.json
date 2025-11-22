@@ -1,0 +1,41 @@
+{
+   "action": {
+      "default_icon": "assets/logo_24x24.png",
+      "default_popup": "popup.html",
+      "default_title": "__MSG_actionTitle__"
+   },
+   "background": {
+      "service_worker": "js/background.js"
+   },
+   "commands": {
+      "open-extension": {
+         "description": "打开插件AI-Memos",
+         "suggested_key": {
+            "default": "Ctrl+Shift+F",
+            "mac": "Command+Shift+V"
+         }
+      },
+      "send-to-memos": {
+         "description": "发送选中文本到AI-Memos",
+         "suggested_key": {
+            "default": "Ctrl+Shift+U",
+            "mac": "Command+Shift+M"
+         }
+      }
+   },
+   "default_locale": "en",
+   "description": "__MSG_extDescription__",
+   "homepage_url": "https://withai.design",
+   "icons": {
+      "128": "assets/logo.png",
+      "16": "assets/logo.png",
+      "48": "assets/logo.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAnyqGsmmlVQg1iBTA6vfC7rMQt09d9FJFjDaROdDzbB69T6aTX4YEQvz9BpuMM2E2OgRl5OQhHxhXK0C3Huno8ukb7CoNQTiZlGMKYjcopZnQNIQO6QOMXWkVw+Xk/B83ek3X/cOsfU0E0lNB34tHEDfN55rduohPYzuUHlB22uSz1GsXBu3zXft4niLd9+r54rDlyWXY0767N7sz1mVfO8miDRJdBZpKWmCk00JRm1LCDvegcXxwHalx7W2euThCz1haR/dAwnWs/Wy67KVussWkLeeuRFNkwrnow4QvdmmRVDMk1q/G9DXXn+7x+NThT8WE4FGPiErQMG0dduHqFQIDAQAB",
+   "manifest_version": 3,
+   "name": "__MSG_extName__",
+   "permissions": [ "tabs", "storage", "activeTab", "contextMenus", "scripting" ],
+   "host_permissions": [ "<all_urls>" ],
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "2025.11.22"
+}

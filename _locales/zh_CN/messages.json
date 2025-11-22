@@ -1,0 +1,191 @@
+{
+   "actionTitle": {
+      "message": "发送到 AI-MEMOS"
+   },
+   "aiApiKeyRequired": {
+      "message": "请输入 API 密钥"
+   },
+   "aiNoContent": {
+      "message": "请先输入内容"
+   },
+   "aiNotConfigured": {
+      "message": "请先配置 AI 模型"
+   },
+   "aiOptimizeFailed": {
+      "message": "AI 优化失败"
+   },
+   "aiOptimizeSuccess": {
+      "message": "AI 优化完成！"
+   },
+   "aiOptimizeTooltip": {
+      "message": "使用 AI 优化内容"
+   },
+   "aiOptimizing": {
+      "message": "AI 正在优化中..."
+   },
+   "apiFailed": {
+      "message": "API 调用失败"
+   },
+   "apiNotFound": {
+      "message": "API 端点不存在，请检查 Memos 版本"
+   },
+   "archiveFailed": {
+      "message": "归档失败 😭"
+   },
+   "archiveSuccess": {
+      "message": "归档成功！😊"
+   },
+   "extDescription": {
+      "message": "AI赋能的Memos浏览器扩展 - 快速记录、智能整理、优雅管理你的想法与知识"
+   },
+   "extName": {
+      "message": "AI-MEMOS"
+   },
+   "getTabFailed": {
+      "message": "获取标签失败 😭"
+   },
+   "invalidToken": {
+      "message": "无效的 token 或 url 😭"
+   },
+   "languageChangeConfirm": {
+      "message": "确定要切换语言吗？"
+   },
+   "languageChanged": {
+      "message": "语言已切换"
+   },
+   "languageLabel": {
+      "message": "语言"
+   },
+   "linkTooltip": {
+      "message": "获取链接"
+   },
+   "llmApiKeyLabel": {
+      "message": "API 密钥"
+   },
+   "llmApiKeyPlaceholder": {
+      "message": "输入 API 密钥"
+   },
+   "llmCustomModelPlaceholder": {
+      "message": "输入自定义模型名称"
+   },
+   "llmModelLabel": {
+      "message": "AI 模型"
+   },
+   "llmProviderLabel": {
+      "message": "AI 模型提供商"
+   },
+   "lockPrivate": {
+      "message": "仅自己"
+   },
+   "lockProtected": {
+      "message": "成员"
+   },
+   "lockPublic": {
+      "message": "所有人"
+   },
+   "memoFailed": {
+      "message": "发送失败 😭"
+   },
+   "memoSuccess": {
+      "message": "发送成功！😊"
+   },
+   "memoUploading": {
+      "message": "发送中……"
+   },
+   "noMemosFound": {
+      "message": "没有找到任何 memos"
+   },
+   "noSearchResults": {
+      "message": "没有找到匹配的 memos"
+   },
+   "noTagsFound": {
+      "message": "没有找到任何标签"
+   },
+   "picCancelDrag": {
+      "message": "取消上传"
+   },
+   "picDrag": {
+      "message": "拖拽到窗口上传该图片"
+   },
+   "picFailed": {
+      "message": "上传图片失败"
+   },
+   "picPending": {
+      "message": "有图片等待上传"
+   },
+   "picSuccess": {
+      "message": "上传完成"
+   },
+   "picUploading": {
+      "message": "图片上传中……"
+   },
+   "placeApiTokens": {
+      "message": "请填入 Memos Access Tokens"
+   },
+   "placeApiUrl": {
+      "message": "请填入 Memos 主页网址"
+   },
+   "placeContent": {
+      "message": "现在的想法是..."
+   },
+   "placeHideInput": {
+      "message": "默认“仅自己可见”标签名"
+   },
+   "placeShowInput": {
+      "message": "默认“所有人可见”标签名"
+   },
+   "randomTooltip": {
+      "message": "随机回顾"
+   },
+   "saveBtn": {
+      "message": "保存"
+   },
+   "saveSuccess": {
+      "message": "保存信息成功"
+   },
+   "searchNone": {
+      "message": "搜不到，换个词试试"
+   },
+   "searchNow": {
+      "message": "想搜点啥？"
+   },
+   "searchTooltip": {
+      "message": "搜索"
+   },
+   "sendImageTo": {
+      "message": "发送图片至 Memos"
+   },
+   "sendLinkTo": {
+      "message": "发送链接至 Memos"
+   },
+   "sendTo": {
+      "message": "发送至 Memos “%s”"
+   },
+   "settingsBtn": {
+      "message": "设置"
+   },
+   "submitBtn": {
+      "message": "记下"
+   },
+   "tagsTooltip": {
+      "message": "添加标签"
+   },
+   "themeAuto": {
+      "message": "自动"
+   },
+   "themeDark": {
+      "message": "暗黑"
+   },
+   "themeLight": {
+      "message": "亮色"
+   },
+   "todoTooltip": {
+      "message": "添加待办"
+   },
+   "uploadTooltip": {
+      "message": "上传资源"
+   },
+   "visibilityTooltip": {
+      "message": "设置可见范围"
+   }
+}

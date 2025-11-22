@@ -1,0 +1,191 @@
+{
+   "actionTitle": {
+      "message": "Send to AI-MEMOS"
+   },
+   "aiApiKeyRequired": {
+      "message": "Please enter API key"
+   },
+   "aiNoContent": {
+      "message": "Please enter content first"
+   },
+   "aiNotConfigured": {
+      "message": "Please configure AI model first"
+   },
+   "aiOptimizeFailed": {
+      "message": "AI optimization failed"
+   },
+   "aiOptimizeSuccess": {
+      "message": "AI optimization completed!"
+   },
+   "aiOptimizeTooltip": {
+      "message": "Optimize with AI"
+   },
+   "aiOptimizing": {
+      "message": "AI is optimizing..."
+   },
+   "apiFailed": {
+      "message": "API call failed"
+   },
+   "apiNotFound": {
+      "message": "API endpoint not found, please check Memos version"
+   },
+   "archiveFailed": {
+      "message": "Archive Failed 😭"
+   },
+   "archiveSuccess": {
+      "message": "Archive Success 😊"
+   },
+   "extDescription": {
+      "message": "AI-powered Memos browser extension - Quickly capture, intelligently organize, and elegantly manage your thoughts and knowledge"
+   },
+   "extName": {
+      "message": "AI-MEMOS"
+   },
+   "getTabFailed": {
+      "message": "Get Tab Failed 😭"
+   },
+   "invalidToken": {
+      "message": "Invalid token or url 😭"
+   },
+   "languageChangeConfirm": {
+      "message": "Change language?"
+   },
+   "languageChanged": {
+      "message": "Language changed"
+   },
+   "languageLabel": {
+      "message": "Language"
+   },
+   "linkTooltip": {
+      "message": "Get link"
+   },
+   "llmApiKeyLabel": {
+      "message": "API Key"
+   },
+   "llmApiKeyPlaceholder": {
+      "message": "Enter API key"
+   },
+   "llmCustomModelPlaceholder": {
+      "message": "Enter custom model name"
+   },
+   "llmModelLabel": {
+      "message": "AI Model"
+   },
+   "llmProviderLabel": {
+      "message": "AI Model Provider"
+   },
+   "lockPrivate": {
+      "message": "Only you"
+   },
+   "lockProtected": {
+      "message": "Members"
+   },
+   "lockPublic": {
+      "message": "Everyone"
+   },
+   "memoFailed": {
+      "message": "Failed! 😭"
+   },
+   "memoSuccess": {
+      "message": "Success! 😊"
+   },
+   "memoUploading": {
+      "message": "Sending"
+   },
+   "noMemosFound": {
+      "message": "No memos found"
+   },
+   "noSearchResults": {
+      "message": "No matching memos found"
+   },
+   "noTagsFound": {
+      "message": "No tags found"
+   },
+   "picCancelDrag": {
+      "message": "Cancel upload"
+   },
+   "picDrag": {
+      "message": "Drag upload the image"
+   },
+   "picFailed": {
+      "message": "Uploading failed"
+   },
+   "picPending": {
+      "message": "Image uploading is in progress"
+   },
+   "picSuccess": {
+      "message": "Upload completed"
+   },
+   "picUploading": {
+      "message": "Upload the picture..."
+   },
+   "placeApiTokens": {
+      "message": "Memos Access Tokens"
+   },
+   "placeApiUrl": {
+      "message": "Memos Self Home Url"
+   },
+   "placeContent": {
+      "message": "Any thoughts..."
+   },
+   "placeHideInput": {
+      "message": "Default 'Only visible to you' Tag name"
+   },
+   "placeShowInput": {
+      "message": "Default 'Everyone can see' Tag name"
+   },
+   "randomTooltip": {
+      "message": "Random review"
+   },
+   "saveBtn": {
+      "message": "Save"
+   },
+   "saveSuccess": {
+      "message": "Save Info Success!"
+   },
+   "searchNone": {
+      "message": "Try another word!"
+   },
+   "searchNow": {
+      "message": "What are you looking for?"
+   },
+   "searchTooltip": {
+      "message": "Search"
+   },
+   "sendImageTo": {
+      "message": "Send image to Memos"
+   },
+   "sendLinkTo": {
+      "message": "Send link to Memos"
+   },
+   "sendTo": {
+      "message": "SendTo Memos \"%s\""
+   },
+   "settingsBtn": {
+      "message": "Settings"
+   },
+   "submitBtn": {
+      "message": "Save"
+   },
+   "tagsTooltip": {
+      "message": "Add tags"
+   },
+   "themeAuto": {
+      "message": "Auto"
+   },
+   "themeDark": {
+      "message": "Dark"
+   },
+   "themeLight": {
+      "message": "Light"
+   },
+   "todoTooltip": {
+      "message": "Add todo"
+   },
+   "uploadTooltip": {
+      "message": "Upload resource"
+   },
+   "visibilityTooltip": {
+      "message": "Set visibility scope"
+   }
+}
